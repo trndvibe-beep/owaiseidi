@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Eid Mubarak Meri Jana ❤</title>
+  <style>
+    :root {
+      --pink: #ff69b4;
+      --deeppink: #c71585;
+      --purple: #8a2be2;
+      --gold: #ffd700;
+      --dark: #0f0f23;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #4b0082, #c71585, #ff69b4);
+      color: white;
+      min-height: 100vh;
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+    .page {
+      display: none;
+      padding: 25px 15px;
+      text-align: center;
+      min-height: 100vh;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .active { display: flex; }
+    h1, h2 {
+      font-size: 3.2rem;
+      margin: 20px 0 10px;
+      text-shadow: 3px 3px 12px rgba(0,0,0,0.7);
+      color: var(--gold);
+    }
+    .heart { color: #ff1493; font-size: 1.8rem; }
+    .masti-text {
+      font-size: 1.8rem;
+      line-height: 1.5;
+      margin: 25px 0;
+      max-width: 90%;
+      text-shadow: 2px 2px 8px black;
+    }
+    .romantic-text {
+      font-size: 1.6rem;
+      line-height: 1.7;
+      margin: 20px 0;
+      font-style: italic;
+    }
+    .img-romantic {
+      max-width: 85%;
+      max-height: 50vh;
+      border-radius: 20px;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.6);
+      margin: 25px auto;
+      border: 5px solid rgba(255,255,255,0.3);
+    }
+    .btn {
+      margin: 18px 12px;
+      padding: 16px 45px;
+      font-size: 1.5rem;
+      background: var(--pink);
+      color: white;
+      border: none;
+      border-radius: 60px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(199,21,133,0.5);
+      transition: all 0.4s;
+    }
+    .btn:hover {
+      background: var(--deeppink);
+      transform: scale(1.1) translateY(-5px);
+    }
+    .back-btn {
+      background: #9370db;
+    }
+    .back-btn:hover { background: #7b68ee; }
+    .sparkle {
+      position: absolute;
+      width: 8px; height: 8px;
+      background: white;
+      border-radius: 50%;
+      animation: sparkleAnim 4s infinite;
+      pointer-events: none;
+    }
+    @keyframes sparkleAnim {
+      0%,100% { opacity:0; transform:scale(0.5); }
+      50% { opacity:0.9; transform:scale(1.8); }
+    }
+    footer {
+      margin-top: auto;
+      padding: 25px;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+<audio id="bgMusic" src="0320(1).MP3" loop></audio>
+  <!-- Page 1: Masti wali entry -->
+  <div id="page1" class="page active">
+    <h1>Eid Mubarak Meri Jana! 🌙❤️</h1>
+    <img src="https://thumbs.dreamstime.com/b/adorable-eid-al-fitr-couple-illustration-lanterns-sweet-cartoon-celebrates-under-crescent-moon-holding-lantern-perfect-359198824.jpg" 
+         alt="Cute couple eid" class="img-romantic">
+    <div class="masti-text">
+      Arrey ooo meri jaan! 😏<br>
+      Chand dikha ya nahi? 😜<br>
+      Bas abhi to masti shuru hui hai...<br>
+      Eidi to door ki baat, pehle smile to dikha do na! 🥰
+    </div>
+    <button class="btn" onclick="showPage('page2')">Ab Eidi Ki Baat Karo →</button>
+    <footer>Meri duniya ki sabse pyari ke liye ❤</footer>
+  </div>
+
+  <!-- Page 2: Eidi kb de rahe ho -->
+  <div id="page2" class="page">
+    <h2>Eidi Kab De Rahe Ho ? 💸</h2>
+    <img src="https://thumbs.dreamstime.com/b/eid-mubarak-banner-design-adorable-muslim-couple-character-wishing-each-other-crescent-night-generative-ai-hugging-275273914.jpg" 
+         alt="Romantic couple hug" class="img-romantic">
+    <div class="masti-text">
+      Jana suno... <br>
+      Eid hai, dil bhi khush hai...<br>
+      Par eidi nahi mili to dil toot jayega! 😭<br>
+      Kab dogi? Batao na jaldi! 💔❤️
+    </div>
+    <button class="btn" onclick="showPage('page3')">Theek hai... Main deta hoon! →</button>
+    <button class="btn back-btn" onclick="showPage('page1')">back motu </button>
+  </div>
+
+  <!-- Page 3: Main eidi du ga -->
+  <div id="page3" class="page">
+    <h1>Me hi eidi de deta hu❤ </h1>
+  <img src="2ffcb01f86b84c050003881443f2c265.gif" alt="">
+    <div class="masti-text">
+      Lo ji... eidi tayyar hai! 🤑<br>
+      Dil se dil tak transfer ho rahi hai...<br>
+      Amount? Pura pyar + extra kisses! 😘😘<br>
+      Ab khush?
+    </div>
+    <button class="btn" onclick="showPage('page4')">😘view </button>
+    <button class="btn back-btn" onclick="showPage('page1')">← Home</button>
+  </div>
+
+  <!-- Page 4: Romantic Wish -->
+  <div id="page4" class="page">
+    <h1>Eid Mubarak Meri Pyari Jana ❤🌙</h1>
+    <img src="https://thumbs.dreamstime.com/b/adorable-eid-al-fitr-couple-illustration-lanterns-sweet-cartoon-celebrates-under-crescent-moon-holding-lantern-perfect-359198824.jpg" 
+         alt="Couple with lantern" class="img-romantic">
+    <div class="romantic-text">
+      Is chand ki roshni mein, har dua mein bas tera naam hai...<br>
+      Eid ki har khushi, har muskurahat sirf tere liye hai.<br>
+      Tu meri wajah se hansti rahe, yeh dil har pal dua karta hai.<br><br>
+      Eid Mubarak meri jaan, meri duniya, mera sab kuch... ❤️<br>
+      Hamesha saath rahenge, inshaAllah. 🌟
+    </div>
+    <button class="btn back-btn" onclick="showPage('page1')">← home</button>
+    <footer>motu eid mubarrak 🌙❤️</footer>
+  </div>
+
+  <script>
+    function showPage(pageId) {
+      document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+      document.getElementById(pageId).classList.add('active');
+      window.scrollTo(0, 0);
+    }
+
+    // Sparkles for romantic feel
+    function createSparkle() {
+      const s = document.createElement('div');
+      s.className = 'sparkle';
+      s.style.left = Math.random() * 100 + 'vw';
+      s.style.top = Math.random() * 100 + 'vh';
+      s.style.animationDelay = Math.random() * 3 + 's';
+      document.body.appendChild(s);
+      setTimeout(() => s.remove(), 6000);
+    }
+    setInterval(createSparkle, 700);
+  </script>
+<script>
+document.addEventListener("click", function() {
+  let audio = document.getElementById("bgMusic");
+  audio.play();
+}, { once: true });
+</script>
+</body>
+</html>
